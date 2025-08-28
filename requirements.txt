@@ -1,0 +1,26 @@
+# Core AI and ML libraries
+google-genai>=0.6.0
+
+# Vector database and embeddings
+chromadb>=0.4.0
+sentence-transformers>=2.2.0
+
+# Web framework and UI
+streamlit>=1.29.0
+streamlit-chat>=0.1.0
+
+# PDF processing
+PyPDF2>=3.0.0
+
+# HTTP requests and APIs
+requests>=2.31.0
+finnhub-python>=2.4.0
+
+# Async support
+aiohttp>=3.9.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.5.0
+pandas>=2.1.0
+numpy>=1.24.0
